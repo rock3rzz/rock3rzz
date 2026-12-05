@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" width="900" height="450" role="img" aria-label="Record sleeve rock3rzz Vol. 01 with the record sliding out. Tracklist: CryptoRot, my tool, finds weak cryptography; High Energy Digital, my agency; Safer Internet Project, content and social media; AI lab, local image models and LLMs; Final cut, video editing and content; Growth, digital marketing.">
+<defs><pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(20)"><circle cx="6" cy="6" r="3.2" fill="#e0401c"/></pattern>
+<radialGradient id="vin" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#1c1c1c"/><stop offset="1" stop-color="#060606"/></radialGradient>
+<linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1"><stop offset="0.35" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.18"/><stop offset="0.65" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="sleeve"><rect x="50" y="50" width="330" height="330"/></clipPath></defs>
+<rect width="900" height="450" fill="#0f1115"/>
+<g transform="translate(150 0)"><animateTransform attributeName="transform" type="translate" values="0 0;150 0" keyTimes="0;1" dur="1.6s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1"/>
+<circle cx="215.0" cy="215.0" r="150" fill="url(#vin)"/>
+<circle cx="215.0" cy="215.0" r="142" fill="none" stroke="#2a2a2a" stroke-width="0.8"/>
+<circle cx="215.0" cy="215.0" r="136" fill="none" stroke="#2a2a2a" stroke-width="0.8"/>
+<circle cx="215.0" cy="215.0" r="130" fill="none" stroke="#2a2a2a" stroke-width="0.8"/>
+<circle cx="215.0" cy="215.0" r="124" fill="none" stroke="#2a2a2a" stroke-width="0.8"/>
+<circle cx="215.0" cy="215.0" r="118" fill="none" stroke="#2a2a2a" stroke-width="0.8"/>
+<circle cx="215.0" cy="215.0" r="112" fill="none" stroke="#2a2a2a" stroke-width="0.8"/>
+<circle cx="215.0" cy="215.0" r="106" fill="none" stroke="#2a2a2a" stroke-width="0.8"/>
+<circle cx="215.0" cy="215.0" r="100" fill="none" stroke="#2a2a2a" stroke-width="0.8"/>
+<circle cx="215.0" cy="215.0" r="94" fill="none" stroke="#2a2a2a" stroke-width="0.8"/>
+<circle cx="215.0" cy="215.0" r="88" fill="none" stroke="#2a2a2a" stroke-width="0.8"/>
+<circle cx="215.0" cy="215.0" r="82" fill="none" stroke="#2a2a2a" stroke-width="0.8"/>
+<circle cx="215.0" cy="215.0" r="76" fill="none" stroke="#2a2a2a" stroke-width="0.8"/>
+<circle cx="215.0" cy="215.0" r="70" fill="none" stroke="#2a2a2a" stroke-width="0.8"/>
+<g><animateTransform attributeName="transform" type="rotate" from="0 215.0 215.0" to="360 215.0 215.0" dur="3s" repeatCount="indefinite"/><circle cx="215.0" cy="215.0" r="56" fill="#f5c242"/><circle cx="215.0" cy="215.0" r="56" fill="url(#dots)" opacity="0.35"/><text x="215.0" y="201.0" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="900" fill="#0f1115">RK01</text><text x="215.0" y="243.0" text-anchor="middle" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="10" font-weight="700" fill="#0f1115">SIDE A  33 RPM</text><circle cx="215.0" cy="215.0" r="5" fill="#0f1115"/></g>
+<circle cx="215.0" cy="215.0" r="150" fill="url(#sheen)"/></g>
+<rect x="58" y="60" width="330" height="330" fill="#000" opacity="0.5"/>
+<g clip-path="url(#sleeve)"><rect x="50" y="50" width="330" height="330" fill="#f5c242"/><circle cx="274.4" cy="168.8" r="118" fill="url(#dots)"/><text x="64" y="354" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="190" font-weight="900" fill="#0f1115" letter-spacing="-12">RK</text><text x="70" y="84" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#0f1115">rock3rzz</text><text x="360" y="84" text-anchor="end" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="14" font-weight="700" fill="#0f1115">VOL. 01</text></g>
+<text x="590" y="78" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#f2eee4" letter-spacing="-0.5">Vol. 01, now playing</text>
+<text x="590" y="118" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="12" font-weight="700" fill="#f5c242" letter-spacing="2">SIDE A</text>
+<text x="610" y="146" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="13" fill="#5d5b54">01</text>
+<text x="642" y="146" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#f2eee4">CryptoRot</text>
+<text x="642" y="164" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#a9a595">my tool, finds weak cryptography</text>
+<text x="610" y="192" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="13" fill="#5d5b54">02</text>
+<text x="642" y="192" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#f2eee4">High Energy Digital</text>
+<text x="642" y="210" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#a9a595">my agency</text>
+<text x="610" y="238" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="13" fill="#5d5b54">03</text>
+<text x="642" y="238" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#f2eee4">Safer Internet Project</text>
+<text x="642" y="256" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#a9a595">content and social media</text>
+<text x="590" y="284" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="12" font-weight="700" fill="#f5c242" letter-spacing="2">SIDE B</text>
+<text x="610" y="312" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="13" fill="#5d5b54">04</text>
+<text x="642" y="312" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#f2eee4">AI lab</text>
+<text x="642" y="330" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#a9a595">local image models and LLMs</text>
+<text x="610" y="358" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="13" fill="#5d5b54">05</text>
+<text x="642" y="358" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#f2eee4">Final cut</text>
+<text x="642" y="376" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#a9a595">video editing and content</text>
+<text x="610" y="404" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="13" fill="#5d5b54">06</text>
+<text x="642" y="404" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#f2eee4">Growth</text>
+<text x="642" y="422" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#a9a595">digital marketing</text>
+<path d="M590 134l10 6-10 6z" fill="#e0401c"><animateTransform attributeName="transform" type="translate" calcMode="discrete" values="0 0;0 46;0 92;0 166;0 212;0 258" keyTimes="0.0000;0.1667;0.3333;0.5000;0.6667;0.8333" dur="15.0s" repeatCount="indefinite"/></path>
+</svg>

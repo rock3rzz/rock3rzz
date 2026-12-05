@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 190" width="900" height="190" role="img" aria-label="Got a brand, a site or a campaign? Let us make it loud. See my work at rk01.tech">
+<defs><pattern id="d2" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(20)"><circle cx="5" cy="5" r="2.4" fill="#0f1115"/></pattern></defs>
+<rect width="900" height="190" fill="#f5c242"/>
+<circle cx="810" cy="40" r="120" fill="url(#d2)" opacity="0.18"/>
+<text x="44" y="78" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="40" font-weight="900" fill="#0f1115" letter-spacing="-1">Got a brand, a site or a campaign?</text>
+<text x="44" y="128" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="40" font-weight="900" fill="#e0401c" letter-spacing="-1">Let&#8217;s make it loud.</text>
+<rect x="44" y="146" width="240" height="2" fill="#0f1115"/>
+<text x="800" y="128" text-anchor="end" font-family="Consolas, Menlo, DejaVu Sans Mono, monospace" font-size="24" font-weight="700" fill="#0f1115">rk01.tech</text>
+<path d="M814 120h40m-12 -12l12 12-12 12" fill="none" stroke="#0f1115" stroke-width="3.5"><animateTransform attributeName="transform" type="translate" values="0 0;8 0;0 0" dur="1.4s" repeatCount="indefinite"/></path>
+</svg>
